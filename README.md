@@ -39,10 +39,7 @@ I build ERP systems, online shops and AI tools that take over repetitive work: s
 
 ## 🛠️ Tech stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,js,ts,react,nodejs,nestjs,postgres,sqlite,docker,githubactions&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,django,fastapi,js,ts,react,nodejs,nestjs,postgres,sqlite,docker,githubactions&theme=light" alt="Python, Django, FastAPI, JavaScript, TypeScript, React, Node.js, NestJS, PostgreSQL, SQLite, Docker, GitHub Actions">
-</picture>
+<img src="https://skillicons.dev/icons?i=py,django,fastapi,js,ts,react,nodejs,nestjs,postgres,sqlite,docker,githubactions&theme=dark" alt="Python, Django, FastAPI, JavaScript, TypeScript, React, Node.js, NestJS, PostgreSQL, SQLite, Docker, GitHub Actions">
 
 **AI and automation:** Claude API, tool use, RAG, MCP, n8n, Telegram bots
 
