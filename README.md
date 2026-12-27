@@ -37,6 +37,13 @@ I build ERP systems, online shops and AI tools that take over repetitive work: s
 
 </details>
 
+## 🤝 Services on Fiverr
+
+- [Connect Claude to your files and documents](https://www.fiverr.com/marius_dicusara/connect-claude-to-your-files-and-documents-with-mcp-setup)
+- [PDF invoices to Excel, with every total checked](https://www.fiverr.com/marius_dicusara/extract-pdf-invoices-to-excel-with-every-total-checked)
+- [AI sales bot for Telegram](https://www.fiverr.com/marius_dicusara/build-an-ai-sales-bot-for-telegram-with-cart-and-crm)
+- [Bug fixes in Python, Django and FastAPI](https://www.fiverr.com/marius_dicusara/fix-bugs-in-your-python-django-or-fastapi-code)
+
 ## 🛠️ Tech stack
 
 <img src="https://skillicons.dev/icons?i=py,django,fastapi,js,ts,react,nodejs,nestjs,postgres,sqlite,docker,githubactions&theme=dark" alt="Python, Django, FastAPI, JavaScript, TypeScript, React, Node.js, NestJS, PostgreSQL, SQLite, Docker, GitHub Actions">
@@ -45,4 +52,4 @@ I build ERP systems, online shops and AI tools that take over repetitive work: s
 
 ## 📫 Contact
 
-[Email](mailto:itdicusaramarius@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~012261421a5759f6b6)
+[Email](mailto:itdicusaramarius@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~012261421a5759f6b6) · [Fiverr](https://www.fiverr.com/marius_dicusara)
